@@ -1,6 +1,6 @@
 {
   "dependencies": {
-    "linkedom": "0.16.4",
+    "linkedom": "0.18.15",
     "svg-path-commander": "2.0.9"
   }
 }
